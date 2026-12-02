@@ -1,0 +1,8 @@
+# build output
+build/
+build-*/
+sdcard/
+TODO.md
+# submodules: tracked as links only; never add their files directly
+pico-extras/
+fatfs/
